@@ -30,7 +30,7 @@
 | [**GPUCloud**](https://gpu-cloud-pi.vercel.app/)<br>([Client](https://github.com/IshanRastogi98/gpu-cloud-client) • [Releases](https://github.com/IshanRastogi98/GPUCloudHost-Releases)) | 3-component distributed GPU/CPU compute platform: Next.js 16 control plane (48 API routes, atomic `FOR UPDATE SKIP LOCKED` job leasing), WSL2/Dockerode sandboxed host daemon (zero DB credentials on host, `CapDrop: ALL`, `cgroups v2` limits), Tauri v2 `.msi` Windows installer, and Razorpay ledger backed by **72 automated tests**. | Next.js 16, TypeScript, Node.js, PostgreSQL (Neon), Drizzle ORM, Docker, Rust (Tauri v2), Upstash Redis |
 | [**MindsViewMsg**](https://mindsviewmsg.vercel.app/)<br>([Repo](https://github.com/IshanRastogi98/mindsviewmsg)) | Privacy-first anonymous messaging platform with NextAuth, strict Zod payload validation, and 5-tier per-route LRU rate limiting reducing redundant DB lookups by **60%+**. | Next.js 16, TypeScript, NextAuth, MongoDB, Zod, Tailwind CSS |
 | [**INSPIRE IIIT Bhopal**](https://inspire-bhopal.vercel.app/) | Official technical club portal co-built in a 2-person core team with SSR/SEO routing, Firebase Auth/Admin SDK RBAC, and server-validated time-bound quiz workflows. | Next.js 16, React 19, Firebase, Firestore, Cloudinary |
-| [**VantEdge**](https://github.com/IshanRastogi98/vantedge) | AI-powered personalized education platform offering structured JEE/NEET & DSA learning roadmaps with Razorpay wallet credits. | Next.js, PostgreSQL, Drizzle ORM, Firestore, AI SDKs |
+| [**VantEdge**](https://github.com/IshanRastogi98/vantedge) | AI-powered personalized education platform offering structured DSA learning roadmaps. | Next.js, Firestore, AI SDKs |
 
 ---
 
